@@ -1,0 +1,9 @@
+# Week 7: Gospel Connections
+
+## 1. How can your testimony of the gospel influence the way you use and interact with technology?
+
+My testimony teaches me that Heavenly Father has allowed us to discover the technologies that exist today, and that He continues to allow us to discover and develop more. Because technology is a gift, I believe it should be used to benefit our community and the people around us, and we have a responsibility to use it well. Heavenly Father also gave us agency, and He will not override it. He knows that technology can be misused, but He invites us to choose to do good for ourselves and for others. This semester, I saw this most clearly in how I used AI tools for my homework. At times I was tempted to let AI do all the work, so I set up rules to keep that from happening, and those rules pushed me to think more deeply about the material I was learning. To me, using AI honestly means two things: clearly stating how I used it in my assignments, and not fooling myself into letting it do everything, because then I would not actually learn.
+
+## 2. How can your testimony of the gospel influence your choices, interactions, and conduct in the workplace?
+
+The gospel has a big influence on my life because it is the main lens through which I see the world. It has been part of my life since I was born, so it is part of who I am, and that includes how I act at work. I experienced this at my first job, working at Teleperformance in the Comcast billing department. We had metrics and sales goals to meet, and we were expected to lie to customers just to sell more products. I saw angry customers call back because they had been charged more than they expected, because the offers they were promised were not honored, or because another agent had lied to them. My supervisor pushed me to do the same, but I chose to resign because it went against my values.
